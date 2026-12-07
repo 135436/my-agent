@@ -1,0 +1,20 @@
+{
+  "query": "江西 光电产业 政策 规划",
+  "before": {
+    "single_count": 5,
+    "single_relevant": 3,
+    "single_top3_relevant": 1,
+    "single_top3_homepage": 3,
+    "dossier_sources": 3,
+    "dossier_relevant": 1
+  },
+  "after": {
+    "single_count": 13,
+    "single_relevant": 10,
+    "single_top3_relevant": 3,
+    "single_top3_homepage": 0,
+    "dossier_sources": 13,
+    "dossier_relevant": 8,
+    "dossier_lines": 13
+  }
+}

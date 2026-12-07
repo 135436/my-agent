@@ -1,0 +1,28 @@
+# 模型配置示例（不含任何真实密钥，可安全提交/分发）。
+# 复制为 models.yaml 后填写自己的密钥：Windows: copy models.example.yaml models.yaml
+# 公网部署请使用 models.public.yaml（访客自填密钥，服务端不落盘）。
+models:
+- id: openai-gpt4o
+  name: OpenAI GPT-4o
+  provider: openai
+  base_url: https://api.openai.com/v1
+  api_key: ''
+  model: gpt-4o
+  enabled: true
+  extra: {}
+- id: deepseek-chat
+  name: DeepSeek Chat
+  provider: openai
+  base_url: https://api.deepseek.com/v1
+  api_key: ''
+  model: deepseek-chat
+  enabled: true
+  extra: {}
+- id: anthropic-claude
+  name: Claude Sonnet 5.5
+  provider: anthropic
+  base_url: https://api.anthropic.com
+  api_key: ''
+  model: claude-sonnet-5-5
+  enabled: true
+  extra: {}

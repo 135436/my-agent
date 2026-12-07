@@ -1,0 +1,32 @@
+# 本地/部署敏感配置
+backend/.env
+deploy.env
+# 运行时模型配置（可能含真实 API Key），请勿提交
+backend/config/models.yaml
+
+# 运行期数据
+backend/data/sessions.json
+backend/data/files/
+backend/data/Common/
+backend/data/GitHubProtocolHandler/
+backend/data/VsWebProtocolSelector/
+# 注意：backend/webapp 是部署所需的构建产物副本，不要忽略
+
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# 公网隧道：本地配置、二进制与日志
+ngrok.env
+tools/ngrok.exe
+tools/ngrok
+tools/cloudflared.exe
+tools/*.log
+tools/*.pid
+# 可选：把密钥集中放到 .secrets/（该目录不提交）
+.secrets/

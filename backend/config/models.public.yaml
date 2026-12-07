@@ -1,0 +1,28 @@
+# 公网部署用模型清单：只保留接入地址与模型名，不含任何真实密钥。
+# 访客在页面「API 设置」填写自己的模型 Key（按模型分别保存在本机浏览器），随请求临时使用，不落盘。
+# 通过环境变量 MODELS_CONFIG_PATH=config/models.public.yaml 指定本文件。
+models:
+- id: deepseek-chat
+  name: DeepSeek Chat
+  provider: openai
+  base_url: https://api.deepseek.com/v1
+  api_key: ''
+  model: deepseek-chat
+  enabled: true
+  extra: {}
+- id: openai-gpt4o
+  name: OpenAI GPT-4o
+  provider: openai
+  base_url: https://api.openai.com/v1
+  api_key: ''
+  model: gpt-4o
+  enabled: true
+  extra: {}
+- id: anthropic-claude
+  name: Claude Sonnet 5.5
+  provider: anthropic
+  base_url: https://api.anthropic.com
+  api_key: ''
+  model: claude-sonnet-5-5
+  enabled: true
+  extra: {}

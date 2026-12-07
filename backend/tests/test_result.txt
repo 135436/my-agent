@@ -1,0 +1,34 @@
+test_13_docx_with_table (__main__.TestDocumentChain.test_13_docx_with_table) ... C:\Users\HUAWEI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\starlette\_utils.py:40: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  return asyncio.iscoroutinefunction(obj) or (callable(obj) and asyncio.iscoroutinefunction(obj.__call__))
+ok
+test_14_docx_empty (__main__.TestDocumentChain.test_14_docx_empty)
+空 docx：无正文属预期，但上传/注入流程不得报错，文件名应进入模型。 ... ok
+test_15_utf8_txt (__main__.TestDocumentChain.test_15_utf8_txt) ... ok
+test_16_gbk_txt (__main__.TestDocumentChain.test_16_gbk_txt) ... ok
+test_17_markdown (__main__.TestDocumentChain.test_17_markdown) ... ok
+test_18_json (__main__.TestDocumentChain.test_18_json) ... ok
+test_19_long_text (__main__.TestDocumentChain.test_19_long_text) ... ok
+test_20_special_markdown (__main__.TestDocumentChain.test_20_special_markdown) ... ok
+test_01_user_policy_table_bad_dimension (__main__.TestExcelChain.test_01_user_policy_table_bad_dimension)
+用例1（用户基准）：dimension 错误的多行政策表，必须解析出全部行并进入模型。 ... C:\Users\HUAWEI\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\starlette\_utils.py:40: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+  return asyncio.iscoroutinefunction(obj) or (callable(obj) and asyncio.iscoroutinefunction(obj.__call__))
+ok
+test_02_standard_excel (__main__.TestExcelChain.test_02_standard_excel) ... ok
+test_03_multisheet_excel (__main__.TestExcelChain.test_03_multisheet_excel) ... ok
+test_04_large_excel (__main__.TestExcelChain.test_04_large_excel) ... ok
+test_05_nulls_excel (__main__.TestExcelChain.test_05_nulls_excel) ... ok
+test_06_special_excel (__main__.TestExcelChain.test_06_special_excel)
+公式单元格在 data_only=True 下读为空是 openpyxl 正常行为； ... ok
+test_07_merged_excel (__main__.TestExcelChain.test_07_merged_excel) ... ok
+test_08_header_only_excel (__main__.TestExcelChain.test_08_header_only_excel)
+纯表头：无数据行，但表头必须进入模型。 ... ok
+test_09_wide_excel (__main__.TestExcelChain.test_09_wide_excel) ... ok
+test_10_cn_industry_excel (__main__.TestExcelChain.test_10_cn_industry_excel) ... ok
+test_11_bad_dimension_excel (__main__.TestExcelChain.test_11_bad_dimension_excel)
+根因回归：人工篡改 dimension=A1 的表格，必须解析出全部 30 行并进入模型。 ... ok
+test_12_csv (__main__.TestExcelChain.test_12_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.136s
+
+OK

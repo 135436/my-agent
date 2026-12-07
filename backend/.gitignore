@@ -1,0 +1,16 @@
+# 密钥等敏感配置文件，禁止提交到版本库
+.env
+# 运行时模型配置（保存模型管理页填写的 API Key）
+config/models.yaml
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# 运行期生成的文件（上传原件 / 报告 / 信号 / 会话）
+data/files/
+data/sessions.json

@@ -1,0 +1,36 @@
+# Render Blueprint：从 GitHub 一键部署（免费 Web Service）。
+# 使用方法见 DEPLOY_RENDER.md。
+services:
+  - type: web
+    name: llm-agent-platform
+    runtime: python
+    plan: free
+    region: singapore          # 国内访问相对较好；也可改 oregon / frankfurt 等
+    branch: main
+    autoDeploy: true
+    buildCommand: pip install --upgrade pip && pip install -r backend/requirements.txt
+    startCommand: bash start_cloud.sh
+    healthCheckPath: /api/health
+    envVars:
+      # 访客必须输入的口令（在 Render 控制台填入，不要写进仓库）
+      - key: ACCESS_CODE
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: AUTH_SECRET
+        sync: false
+      # 公网部署：不让访客回落到服务端模型 Key；搜索默认只用访客自己的 Key
+      - key: MODELS_CONFIG_PATH
+        value: config/models.public.yaml
+      - key: ALLOW_SERVER_KEY
+        value: "false"
+      - key: ALLOW_SERVER_SEARCH_KEY
+        value: "false"
+      # Render 走 HTTPS，Cookie 必须加 Secure
+      - key: COOKIE_SECURE
+        value: "true"
+      # 公网限流：单 IP 每分钟高频接口上限
+      - key: RATE_LIMIT_PER_MIN
+        value: "30"
+      - key: PYTHONUNBUFFERED
+        value: "1"
